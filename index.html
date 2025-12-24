@@ -1,0 +1,245 @@
+<!DOCTYPE html><html class="LNBody"><head><title>Facecast</title><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><meta name="theme-color" content="#000"><meta charset="utf-8"><meta http-equiv="Cache-control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta name="description" content=""><meta property="og:title" content="Test2"><meta property="og:description" content=""><meta property="og:image" content="/f/7/255-preview21.jpg"><!-- Sentry--><script type="text/javascript">(async function() {
+  const queryString = window.location.search;
+  const parameters = new URLSearchParams(queryString);
+
+  if((parameters.get('no_sentry') && Number(parameters.get('no_sentry')))) {
+    return
+  }
+
+  const release = "player@1.0.0-prod";
+
+  const initAfterLoad = () => {window?.Sentry?.init?.({
+    environment: "production",
+    dsn: "https://c338630930a5427f9bb743af267918a9@sentry.facecast.net/3",
+    maxValueLength: 5000,
+    release,
+    ignoreErrors: [
+      "null is not an object (evaluating 'document.querySelector",
+      "Object Not Found Matching",
+      "m.forEach",
+      "ResizeObserver",
+      "WebSocket",
+      "clappr",
+      "Clappr",
+      "$ is not defined",
+      "Can't find variable: $",
+      "jQuery",
+      "jquery",
+      "Clappr is not defined",
+      "ShowBalloonImpl",
+      "Illegal invocation",
+      "Failed to execute 'getBattery' on 'Navigator': Illegal invocation",
+      "InvalidStateError",
+      "MediaControlEpisodes is not defined",
+      "Exception invoking clearTimeout",
+      "originalPrompt",
+      "The object is in an invalid state",
+      "'NavigationEpisodes' is undefined",
+      "out of memory",
+    ],
+    ignoreUrls: [
+      // Chrome extensions
+      /extensions\//i,
+      /^chrome:\/\//i,
+      // Firefox extensions
+      /^resource:\/\//i,
+    ],
+  });};
+
+  function loadScript(src) {
+    const script = document.createElement('script');
+    script.src = src;
+    script.setAttribute("crossorigin", "anonymous");
+
+    return new Promise((res, rej) => {
+      script.onload = () => res();
+      script.onerror = () => rej();
+      document.getElementsByTagName('head')[0].appendChild(script);
+    })
+  }
+
+  await loadScript("https://browser.sentry-cdn.com/6.2.5/bundle.min.js")
+  initAfterLoad()
+})()
+</script><!-- Yandex.Metrika counter--><script type="text/javascript">(function () {
+  const queryString = window.location.search;
+  const parameters = new URLSearchParams(queryString);
+
+  if((parameters.get('no_track') && Number(parameters.get('no_track')))) {
+    return
+  }
+
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date();
+  for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+  (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+  ym(40494540, "init", {
+    clickmap:true,
+    trackLinks:true,
+    accurateTrackBounce:true
+  });
+
+})()</script><noscript><div><img src="https://mc.yandex.ru/watch/40494540" style="position:absolute; left:-9999px;" alt=""></div></noscript><script type="text/javascript">try {
+  const urlParams = new URLSearchParams(window.location.search);
+  const no_template = urlParams.get('no_template');
+  if (no_template !== '1') {
+  var BUILD_HASH = ``
+  var TEMPLATE_EVENT_DATA = JSON.parse('{\"analytics_push_interval\":\"10\",\"anonimous_chat\":0,\"auth_hb_delay\":\"15\",\"auth_hb_error_limit\":\"10\",\"banner_align\":\"center\",\"banner_closable\":1,\"banner_latest_start_timestamp\":0,\"banner_loop\":1,\"banner_manual_mode\":1,\"banner_show_delay\":5,\"banner_show_delay_format\":\"seconds\",\"banner_show_id\":\"0\",\"banner_show_time\":5,\"banner_show_time_format\":\"seconds\",\"banner_urls\":\"[]\",\"banner_valign\":\"bottom\",\"big_buffer_default\":\"30\",\"channel_id\":53603,\"chat\":0,\"chat_backend\":\"\",\"chat_open\":0,\"chat_questions_only_mode\":0,\"chat_v2\":1,\"code\":\"h4swv4\",\"comments_selfnaming\":0,\"date_plan_start\":\"24.12.2025 11:27:00\",\"date_plan_start_ts\":1766564820,\"date_real_start_ts\":1766565020,\"days_to_store\":1,\"default_quality\":-1,\"description\":\"\",\"disable_chat_email\":0,\"disable_message\":\"\",\"duration\":37,\"enable_chat_questions\":0,\"enable_cookie_verify\":0,\"episodes\":\"\",\"episodes_open\":0,\"facebook_pixel_id\":\"\",\"fcloud_event_id\":\"\",\"global_default_quality\":\"4\",\"global_max_quality\":\"0\",\"google_analytics_id\":\"\",\"has_analytics\":0,\"has_banners\":0,\"has_big_buffer\":0,\"has_custom_counters\":0,\"has_customize\":0,\"has_disabled\":0,\"has_embed\":1,\"has_episodes\":0,\"has_hd\":0,\"has_multicam\":0,\"has_name_for_comments\":1,\"has_phone_validation\":0,\"has_phone_validation_by_flashcall\":0,\"has_polls\":0,\"has_sso\":0,\"has_ticket_lifetime\":0,\"has_userreg\":0,\"has_viewer_presence_confirmation\":0,\"has_webrtc\":0,\"has_whitelabel\":0,\"hb_delay\":\"300\",\"id\":178658,\"image_id\":255,\"is_facecastpro\":1,\"is_live\":1,\"logo_click_url\":\"\",\"logo_name\":\"\",\"logo_path\":\"\",\"max_quality\":-1,\"mlang\":0,\"multicam_cams_count\":0,\"multitrack\":\"[]\",\"name\":\"Test2\",\"poll_hb_delay\":\"5\",\"polls\":null,\"poster_extension\":\"jpg\",\"presentation_schedule\":\"\",\"serial\":2,\"show_cnt\":0,\"snippet_img_id\":255,\"start_dvr_time\":0,\"stat_hb_delay\":\"30\",\"time_till_start\":-241,\"time_viewers_max\":\"2025-12-24 11:30:00\",\"timezone\":\"Москва\",\"traffic_distribution_method\":1,\"use_dvr\":1,\"use_fcloud\":0,\"user_id\":23200,\"userreg_strict\":0,\"vast_url\":\"\",\"view_mode_id\":1,\"viewer_data\":null,\"viewer_presence_confirmation_block_background_watch\":0,\"viewer_presence_confirmation_display_default_interval\":\"60\",\"viewer_presence_confirmation_display_randomization_interval\":\"60\",\"viewer_presence_confirmation_display_time\":\"60\",\"viewer_presence_confirmation_interval\":0,\"viewer_presence_confirmation_manual_mode\":0,\"viewer_presence_confirmation_manual_times\":\"\",\"viewer_presence_confirmation_randomization_percentage\":0,\"viewer_presence_confirmation_sound_notify\":0,\"viewers_max\":1,\"viewers_now\":1,\"viewers_uniq\":1,\"yandex_metrika_id\":\"\"}');
+  var GET_SERVERS = JSON.parse('[{\"backup\":0,\"cdn\":0,\"data\":1,\"delay\":0,\"event\":1,\"group\":2,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"e10-fd.facecast.net\"},{\"backup\":0,\"cdn\":0,\"data\":1,\"delay\":0,\"event\":1,\"group\":1,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"e10-ll.facecast.net\"},{\"backup\":0,\"cdn\":0,\"data\":1,\"delay\":0,\"event\":1,\"group\":3,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"e10-m9.facecast.net\"},{\"backup\":0,\"cdn\":1,\"data\":1,\"delay\":0,\"event\":1,\"group\":101,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"cdn-1.facecast.net\"},{\"backup\":0,\"cdn\":1,\"data\":1,\"delay\":0,\"event\":1,\"group\":102,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"cdn-2.facecast.net\"},{\"backup\":0,\"cdn\":1,\"data\":1,\"delay\":0,\"event\":1,\"group\":103,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"cdn-3.facecast.net\"},{\"backup\":0,\"cdn\":0,\"data\":1,\"delay\":0,\"event\":1,\"group\":4,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"e10-sd.facecast.net\"},{\"backup\":0,\"cdn\":0,\"data\":1,\"delay\":0,\"event\":1,\"group\":5,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"e10-cl.facecast.net\"},{\"backup\":0,\"cdn\":0,\"data\":1,\"delay\":0,\"event\":1,\"group\":6,\"meloman\":0,\"priority\":100,\"public\":1,\"src\":\"e10-eq.facecast.net\"}]');
+  console.log(TEMPLATE_EVENT_DATA,GET_SERVERS);
+  }
+}
+catch(e) {
+  console.debug("Не удалось получить первоначальное состояние евентдаты")
+}
+</script><script type="text/javascript">// from src=//cdnjs.cloudflare.com/ajax/libs/Flowtype.js/1.1.0/flowtype.min.js
+var initializeFlowType = function() {
+    (function (n) {
+    n.fn.flowtype = function (i) {
+    var m = n.extend(
+    {
+    maximum: 9999,
+    minimum: 1,
+    maxFont: 9999,
+    minFont: 1,
+    fontRatio: 35,
+    },
+    i
+    ),
+    t = function (i) {
+    var t = n(i),
+    o = t.width(),
+    u = o > m.maximum ? m.maximum : o < m.minimum ? m.minimum : o,
+    a = u / m.fontRatio,
+    f = a > m.maxFont ? m.maxFont : a < m.minFont ? m.minFont : a;
+    t.css("font-size", f + "px");
+    };
+    return this.each(function () {
+    var i = this;
+    n(window).resize(function () {
+    t(i);
+    }),
+    t(this);
+    });
+    };
+    })(jQuery);
+}</script><script type="text/javascript">if (window.document.documentMode) {
+  var polyfills = document.createElement('script');
+  polyfills.setAttribute('src', "/w/build/polyfills.min.js");
+  document.head.appendChild(polyfills);
+}
+  // /Remove "Moderate" option from chat messages moderation popup</script><!-- Exit fullscreen mode to authorize in chat widget--><script type="text/javascript">var runModerateHc = function() {
+  $(document).ready(function () {
+        var d_body = document.getElementsByTagName("body")[0];
+        observeDOM(d_body, function (m) {
+        m.forEach(function (el) {
+        if (el.addedNodes.length) {
+        if (
+        el.addedNodes[0].className ===
+        "hcc hc__authorization e__hc__popup"
+        ) {
+        closeFullscreen();
+        }
+        }
+        });
+        });
+        });
+        function closeFullscreen() {
+        if (
+        player &&
+        player.core &&
+        typeof player.core.exitFullscreen !== "undefined"
+        ) {
+        player.core.exitFullscreen();
+        }
+        }
+}
+</script><!-- Exit fullscreen mode to authorize in chat widget--><script type="text/javascript">var mobileHb = function() {
+  if (Clappr.Browser.isMobile) {
+$(document).ready(hB);
+function hB() {
+if (!$(".Iframe_body").length) {
+hB();
+return;
+}
+}
+}
+}</script><script type="text/javascript">function getCookie(key) {
+  var cookies = document.cookie.split(';');
+  for (var i = 0; i < cookies.length; i++) {
+    var cookie = cookies[i].trim();
+    if (cookie.indexOf(key + '=') === 0) {
+      return cookie.substring(key.length + 1);
+    }
+  }
+  return null;
+}
+const LOCAL_STORAGE_TRANSLATE_KEY = 'X-Facecast-Accept-Language'
+var bundle = document.createElement('script');
+
+bundle.type = 'text/javascript';
+const bundleSrc = `/w/build/bundle-v2.50.3-4-gea260ad.js?lang=${getCookie(LOCAL_STORAGE_TRANSLATE_KEY) ?? navigator.language}`;
+bundle.setAttribute('src', bundleSrc);
+bundle.onload = function() {
+  initializeFlowType();
+  runModerateHc();
+  mobileHb();
+}
+document.head.appendChild(bundle);
+</script><!-- Latest compiled and minified CSS--><link rel="stylesheet" href="/w/build/bundle-v2.50.3-4-gea260ad.css"><!-- Remove "Moderate" option from chat messages moderation popup--><script>var observeDOM = (function () {
+var MutationObserver =
+window.MutationObserver || window.WebKitMutationObserver;
+return function (obj, callback) {
+if (!obj || !obj.nodeType === 1) return;
+if (MutationObserver) {
+var obs = new MutationObserver(function (mutations, observer) {
+callback(mutations);
+});
+obs.observe(obj, { childList: true, subtree: true });
+} else if (window.addEventListener) {
+obj.addEventListener("DOMNodeInserted", callback, false);
+obj.addEventListener("DOMNodeRemoved", callback, false);
+}
+};
+})();
+setTimeout(function () {
+var hypercomments_widget = document.querySelector(
+"#hypercomments_widget"
+);
+observeDOM(hypercomments_widget, function (m) {
+removeModerates();
+});
+}, 500);
+function removeModerates() {
+var msg_elements = document.querySelectorAll(
+".hc__message__popup__item:last-child"
+);
+for (var i = 0; i < msg_elements.length; i++) {
+if (msg_elements[i]) {
+var spanModerates = msg_elements[i].children;
+if (
++spanModerates.length === 3 &&
+(spanModerates[1].innerText === "Moderate" ||
+spanModerates[1].innerText === "Модерировать")
+) {
+msg_elements[i].style.display = "none";
+msg_elements[i].parentNode.setAttribute(
+"style",
+"height: auto !important"
+);
+}
+}
+}
+}
+</script></head><body class="Iframe_body"><div></div><div class="info_text" style="pointer-events: none">Facecast &mdash; &pcy;&rcy;&ocy;&fcy;&iecy;&scy;&scy;&icy;&ocy;&ncy;&acy;&lcy;&softcy;&ncy;&acy;&yacy; &vcy;&icy;&dcy;&iecy;&ocy;&pcy;&lcy;&acy;&tcy;&fcy;&ocy;&rcy;&mcy;&acy; &icy; &ocy;&bcy;&ocy;&rcy;&ucy;&dcy;&ocy;&vcy;&acy;&ncy;&icy;&iecy; &dcy;&lcy;&yacy;
+&ocy;&ncy;&lcy;&acy;&jcy;&ncy;-&tcy;&rcy;&acy;&ncy;&scy;&lcy;&yacy;&tscy;&icy;&jcy;. &Pcy;&lcy;&acy;&tcy;&ncy;&ycy;&iecy; &icy; &zcy;&acy;&shchcy;&icy;&shchcy;&iecy;&ncy;&ncy;&ycy;&iecy; &tcy;&rcy;&acy;&ncy;&scy;&lcy;&yacy;&tscy;&icy;&icy;. &Ucy;&ncy;&icy;&vcy;&iecy;&rcy;&scy;&acy;&lcy;&softcy;&ncy;&ycy;&jcy;
+&icy;&ncy;&scy;&tcy;&rcy;&ucy;&mcy;&iecy;&ncy;&tcy; &dcy;&lcy;&yacy; &scy;&tcy;&rcy;&icy;&mcy;&icy;&ncy;&gcy;&acy;, &khcy;&ocy;&scy;&tcy;&icy;&ncy;&gcy;&acy; &icy; &mcy;&ocy;&ncy;&iecy;&tcy;&icy;&zcy;&acy;&tscy;&icy;&icy; &vcy;&icy;&dcy;&iecy;&ocy;. &Pcy;&ocy;&dcy;&dcy;&iecy;&rcy;&zhcy;&kcy;&acy; &kcy;&lcy;&icy;&iecy;&ncy;&tcy;&ocy;&vcy;
+24&times;7.</div><div id="font-preloader" style="opacity: 0; pointer-events: none; position: fixed"><div style="font-family: Roboto; font-weight: 400; font-size: 16px">Roboto-Regular</div><div style="font-family: Roboto; font-weight: 500; font-size: 16px">Roboto-Medium</div><div style="font-family: Roboto; font-weight: 700; font-size: 16px">Roboto-Bold</div></div><div class="LNIframe" id="LNIframe"></div><div class="app-preloader"><div class="spinner-three-bounce-player-preloader" role="status"><div></div><span class="visually-hidden">&Pcy;&lcy;&iecy;&iecy;&rcy; &zcy;&acy;&gcy;&rcy;&ucy;&zhcy;&acy;&iecy;&tcy;&scy;&yacy;</span></div></div><div class="rec" style="display: none">&Vcy; &zcy;&acy;&pcy;&icy;&scy;&icy;</div><div class="awa" style="display: none">&ZHcy;&dcy;&iecy;&mcy; &ncy;&acy;&chcy;&acy;&lcy;&acy; &tcy;&rcy;&acy;&ncy;&scy;&lcy;&yacy;&tscy;&icy;&icy;...</div><div class="disable" style="display: none">&Tcy;&rcy;&acy;&ncy;&scy;&lcy;&yacy;&tscy;&icy;&yacy; &zcy;&acy;&bcy;&lcy;&ocy;&kcy;&icy;&rcy;&ocy;&vcy;&acy;&ncy;&acy;</div><div class="broadcast_end" style="display: none">&Tcy;&rcy;&acy;&ncy;&scy;&lcy;&yacy;&tscy;&icy;&yacy; &ncy;&iecy; &vcy; &ecy;&fcy;&icy;&rcy;&iecy;</div><div class="vcnt" style="display: none"></div><div class="metrica"></div><div class="scrub_content"></div><div id="hc-mobile-logout"><div class="hc-mobile-logout-msg">&Vcy;&ycy;&jcy;&tcy;&icy; &icy;&zcy; &chcy;&acy;&tcy;&acy;?</div><div class="hc-mobile-logout-confirm"><div class="hc-mobile-logout-yes"><span>&Dcy;&acy;</span></div><div class="hc-mobile-logout-no"><span>&Ncy;&iecy;&tcy;</span></div></div></div><div id="outdated"></div><div class="player_wrap by_default_hidden"><div class="player" id="player"><img id="tmpimg" src="/w/images/1px.png"></div><div id="player2"></div></div><div class="by_default_hidden" id="player_wrap_right_panel"><div class="right-panel-body"></div></div><div class="by_default_hidden" id="hypercomments_widget"><img id="chat_wait" src="/w/images/wait.png"></div><div id="polls_container"></div><div class="reg-window-wrap by_default_hidden"><div class="reg-window userreg__window" style="display: none"><div class="userreg__header"><div class="userreg__header__title">&Rcy;&iecy;&gcy;&icy;&scy;&tcy;&rcy;&acy;&tscy;&icy;&yacy;</div></div><div class="userreg"><div class="userreg__body"><div class="userreg__custom"></div></div><div class="userreg__body__accept"><input id="userreg-user-accept" type="checkbox"><label>&YAcy; &pcy;&rcy;&icy;&ncy;&icy;&mcy;&acy;&yucy;<a href="//facecast.net/ru/legal/facecast/terms" target="_blank">
+&pcy;&ocy;&lcy;&softcy;&zcy;&ocy;&vcy;&acy;&tcy;&iecy;&lcy;&softcy;&scy;&kcy;&ocy;&iecy; &scy;&ocy;&gcy;&lcy;&acy;&shcy;&iecy;&ncy;&icy;&iecy;</a>              &ncy;&acy; &ocy;&bcy;&rcy;&acy;&bcy;&ocy;&tcy;&kcy;&ucy; &pcy;&iecy;&rcy;&scy;&ocy;&ncy;&acy;&lcy;&softcy;&ncy;&ycy;&khcy; &dcy;&acy;&ncy;&ncy;&ycy;&khcy;</label></div><div class="userreg__body__accept-error userreg__error_field">&Pcy;&ocy;&scy;&tcy;&acy;&vcy;&softcy;&tcy;&iecy; &gcy;&acy;&lcy;&ocy;&chcy;&kcy;&ucy;</div><input class="userreg__btn userreg-reg-btn" id="userreg-btn" type="button" value="Зарегистрироваться" onclick="register(event); return false;"><!-- <input type="button" value="Назад" onclick="backToShortUserregForm(); return false;">--><div class="userreg__footer"><a class="userreg-goback" href="javascript:void(0);" style="width: 100%; display: block" onclick="backToShortUserregForm(); return false;">&IEcy;&scy;&tcy;&softcy; &kcy;&ocy;&dcy;?</a><p class="userreg__warning">* &Ucy;&kcy;&acy;&zcy;&ycy;&vcy;&acy;&jcy;&tcy;&iecy; &rcy;&iecy;&acy;&lcy;&softcy;&ncy;&ycy;&iecy; &dcy;&acy;&ncy;&ncy;&ycy;&iecy;, &ncy;&acy; &ncy;&icy;&khcy; &bcy;&ucy;&dcy;&iecy;&tcy; &ocy;&tcy;&pcy;&rcy;&acy;&vcy;&lcy;&iecy;&ncy; &kcy;&ocy;&dcy; &dcy;&lcy;&yacy;
+&pcy;&rcy;&ocy;&scy;&mcy;&ocy;&tcy;&rcy;&acy;.</p><p class="userreg_phone_warning">** &Ucy;&kcy;&acy;&zcy;&ycy;&vcy;&acy;&jcy;&tcy;&iecy; &rcy;&iecy;&acy;&lcy;&softcy;&ncy;&ycy;&jcy; &ncy;&ocy;&mcy;&iecy;&rcy; &tcy;&iecy;&lcy;&iecy;&fcy;&ocy;&ncy;&acy; &scy; &scy;&icy;&mcy;&vcy;&ocy;&lcy;&ocy;&mcy; &laquo;+&raquo;,
+&ncy;&acy; &ncy;&iecy;&gcy;&ocy; &bcy;&ucy;&dcy;&iecy;&tcy; &ocy;&tcy;&pcy;&rcy;&acy;&vcy;&lcy;&iecy;&ncy; &kcy;&ocy;&dcy; &pcy;&ocy;&dcy;&tcy;&vcy;&iecy;&rcy;&zhcy;&dcy;&iecy;&ncy;&icy;&yacy;. &Ncy;&acy;&pcy;&rcy;&icy;&mcy;&iecy;&rcy; +79999999999.</p></div></div></div><div class="reg-window userreg__window-short" style="display: none"><div class="userreg__header"><div class="userreg__header__title">&Ncy;&acy;&chcy;&acy;&tcy;&softcy; &pcy;&rcy;&ocy;&scy;&mcy;&ocy;&tcy;&rcy;</div></div><div class="userreg"><div class="event_form by_code"><div class="userreg__form"><form name="lform2" onsubmit="authorize(); return false;"><div class="userreg__body__custom"><input id="userreg-pass" type="password" name="password" title="Password" autocomplete="new-password" placeholder="Пароль"></div><div class="event_error userreg__code_error">&Ncy;&iecy;&vcy;&iecy;&rcy;&ncy;&ycy;&jcy; &kcy;&ocy;&dcy;</div><input class="userreg__btn userreg-auth-btn" id="userreg-auth-btn" type="button" value="Смотреть" onclick="authorize(); return false;"><input class="userreg__btn userreg-auth-btn" id="userreg-reg-btn-short" type="button" value="Регистрация" onclick="showFullUserregForm(); return false;"></form></div></div></div></div><div class="reg-window auth_window a-window" style="display: none"><div class="userreg__header auth_header a-header"><div class="title">&Acy;&vcy;&tcy;&ocy;&rcy;&icy;&zcy;&acy;&tscy;&icy;&yacy;</div></div><div class="auth a-auth"><div class="auth_body a-body"><div class="event_form by_code"><form name="lform2" onsubmit="authorize();return false;"><div class="userreg__body__custom"><input class="auth_code_input" id="pass" type="password" name="password" title="Password" autocomplete="new-password" placeholder="Пароль"></div><div class="event_error auth_error">&Ncy;&iecy;&vcy;&iecy;&rcy;&ncy;&ycy;&jcy; &kcy;&ocy;&dcy;</div><input class="sbtn" id="auth-btn" type="button" value="Смотреть" onclick="authorize();return false;"><input class="sbtn sbtn42" id="buy-btn" type="button" value="Купить" onclick="go_buy();"></form></div></div></div></div><div class="reg-window auth_window sso-window" style="display: none"><div class="userreg__header auth_header sso-header"><div class="title">&Acy;&vcy;&tcy;&ocy;&rcy;&icy;&zcy;&acy;&tscy;&icy;&yacy;</div></div><div class="auth sso-auth"><div class="auth_body sso-body"><div class="event_form by_code"><form name="lform2" onsubmit="authorize_from_sso();return false;"><input class="sbtn" id="sso-btn" type="button" value="Войти" onclick="auth_sso();"><a class="userreg-goback" href="javascript:void(0);" onclick="openHaveKeyWindow(); return false;">&IEcy;&scy;&tcy;&softcy; &kcy;&ocy;&dcy;?</a></form></div></div></div></div><div class="reg-window auth_window sso-key-window" style="display: none"><div class="userreg__header auth_header sso-key-header"><div class="title">&Acy;&vcy;&tcy;&ocy;&rcy;&icy;&zcy;&acy;&tscy;&icy;&yacy;</div></div><div class="auth sso-key-auth"><div class="auth_body sso-key-body"><div class="event_form by_code"><form name="lform2" onsubmit="authorize();return false;"><div class="userreg__body__custom"><input class="auth_code_input" id="pass" type="password" name="password" title="Password" autocomplete="new-password" placeholder="Пароль"></div><div class="event_error auth_error">&Ncy;&iecy;&vcy;&iecy;&rcy;&ncy;&ycy;&jcy; &kcy;&ocy;&dcy;</div><input class="sbtn" id="auth-btn" type="button" value="Смотреть" onclick="authorize();return false;"><input class="sbtn" id="back-to-sso-btn" type="button" value="Вход через SSO" onclick="auth_sso();"></form></div></div></div></div><div class="reg-window phone_validation_window" style="display: none"><div class="userreg__header phone_validation_header"><div class="validation_title">&Vcy;&vcy;&iecy;&dcy;&icy;&tcy;&iecy; &kcy;&ocy;&dcy;, &pcy;&ocy;&lcy;&ucy;&chcy;&iecy;&ncy;&ncy;&ycy;&jcy; &pcy;&ocy; &Scy;&Mcy;&Scy;</div></div><div class="phone_validation"><div class="phone_validation_body"><div class="event_form verify_phone"><div class="validation_phone">Empty</div><div class="event_error sms_verification_repeat_time_counter">Next sms may be sent 2 minutes later please wait a little bit!</div><form name="lform3" onsubmit="authorize();return false;"><div class="userreg__body__custom"><input class="validation_code_input" type="text" name="validation_code" title="validation_code" placeholder="Код"></div><div class="event_error verify_error">&Ocy;&shcy;&icy;&bcy;&kcy;&acy; &vcy;&iecy;&rcy;&icy;&fcy;&icy;&kcy;&acy;&tscy;&icy;&icy;</div><input class="sbtn-validation" type="button" value="Подтвердить" onclick="verifyPhoneNumber(event);return false;"><button class="sbtn-validation-repeat" onclick="sms_verification_repeat(event);return false;">&Ocy;&tcy;&pcy;&rcy;&acy;&vcy;&icy;&tcy;&softcy; &iecy;&shchcy;&iecy; &rcy;&acy;&zcy;</button></form></div><!--<div class="phone_validation_footer">
+<button class="sbtn-validation-repeat" onclick="sms_verification_repeat(event);return false;">Отправить сообщение еще раз</button>
+<button class="sbtn-validation-change-phone" style='display: none;'>Сменить номер телефона</button>
+</div>--></div></div></div><div class="reg-window auth_window us-window" style="display: none"><div class="userreg__header auth_header us-header"><div class="title">&Vcy;&vcy;&iecy;&dcy;&icy;&tcy;&iecy; &kcy;&ocy;&dcy;, &pcy;&ocy;&lcy;&ucy;&chcy;&iecy;&ncy;&ncy;&ycy;&jcy; &pcy;&ocy; &ecy;&lcy;&iecy;&kcy;&tcy;&rcy;&ocy;&ncy;&ncy;&ocy;&jcy; &pcy;&ocy;&chcy;&tcy;&iecy;</div></div><div class="auth us-auth"><div class="auth_body us-body"><div class="event_form by_code"><form name="lform2" onsubmit="authorize();return false;"><div class="userreg__body__custom"><input class="auth_code_input" id="us-pass" type="password" name="password" title="Password" autocomplete="new-password" placeholder="Код"></div><div class="event_error auth_error">&Ncy;&iecy;&vcy;&iecy;&rcy;&ncy;&ycy;&jcy; &kcy;&ocy;&dcy;</div><input class="sbtn" id="us-auth-btn" type="button" value="Смотреть" onclick="authorize();return false;"></form></div></div></div></div></div><div class="alert_window_popup" style="display: none"><div class="alert_window_popup_header"><div class="alert_window_popup_title">&Ucy;&scy;&pcy;&iecy;&shcy;&ncy;&acy;&yacy; &rcy;&iecy;&gcy;&icy;&scy;&tcy;&rcy;&acy;&tscy;&icy;&yacy;</div></div><div class="alert_window"><div class="alert_window_body"><div class="alert_window_msg">&Vcy;&ycy; &zcy;&acy;&rcy;&iecy;&gcy;&icy;&scy;&tcy;&rcy;&icy;&rcy;&ocy;&vcy;&acy;&ncy;&ycy; &ncy;&acy; &mcy;&iecy;&rcy;&ocy;&pcy;&rcy;&icy;&yacy;&tcy;&icy;&iecy;.</div><div class="event_form by_code"><form class="alert-confirm" name="lform2"><input class="sbtn-alert-confirm" id="us-auth-btn-confirm-s-reg" type="button" value="Смотреть" onclick="confirm_success_register_popup();return false;"></form></div></div></div></div><div class="error-popup" style="display: none"><div class="error-popup-text"></div><div class="info-reload" onclick="window.location.reload();">&Pcy;&iecy;&rcy;&iecy;&zcy;&acy;&gcy;&rcy;&ucy;&zcy;&icy;&tcy;&softcy;</div></div><div class="viewer_presence_window_popup" style="display: none"><div class="viewer_presence_window_popup_header"><div class="viewer_presence_window_popup_title">&Pcy;&ocy;&dcy;&tcy;&vcy;&iecy;&rcy;&dcy;&icy;&tcy;&iecy; &pcy;&rcy;&icy;&scy;&ucy;&tcy;&scy;&tcy;&vcy;&icy;&iecy;</div></div><div class="alert_window"><div class="alert_window_body"><div class="alert_window_msg">&Pcy;&ocy;&dcy;&tcy;&vcy;&iecy;&rcy;&dcy;&icy;&tcy;&iecy; &scy;&vcy;&ocy;&iecy; &pcy;&rcy;&icy;&scy;&ucy;&tcy;&scy;&tcy;&vcy;&icy;&iecy; &ncy;&acy; &mcy;&iecy;&rcy;&ocy;&pcy;&rcy;&icy;&yacy;&tcy;&icy;&icy;</div><div class="event_form by_code"><form class="alert-confirm" name="lform2"><input class="sbtn-alert-confirm" id="us-auth-btn-confirm-presence" type="button" value="Ok" onclick="window.confirmViewerPresencePopup();return false;"></form></div></div></div></div><div id="fcdebug" style="display: none"><div class="close-btn" onclick="$('#fcdebug').hide();console.log('Type fcdebug() to show debug window')">[x]</div><pre id="dmesg"></pre></div></body></html>
